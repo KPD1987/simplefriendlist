@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaverilista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Kaverilista</h1>
+
+        <p class="info">
+            Lisää listalle kymmenen kaverin nimet.
+        </p>
+
+        <div class="form-area">
+            <input 
+                type="text" 
+                id="nameInput" 
+                placeholder="Kirjoita kaverin nimi"
+            >
+        
+                <button id="addButton">Lisää kaveri</button>
+        </div>
+
+        <p id="message"></p>
+
+        <h2>Kaverit</h2>
+
+        <ul id="friendList"></ul>
+
+        <p class="counter">
+            Lisättyjä kavereita: <span id="friendCount">0</span> / 10
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
